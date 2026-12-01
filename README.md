@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0268-missing-number/) | Easy |
 | [0342-power-of-four](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0367-valid-perfect-square/) | Easy |
+| [0507-perfect-number](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1175-prime-arrangements](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1175-prime-arrangements/) | Easy |
