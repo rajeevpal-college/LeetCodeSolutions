@@ -3,6 +3,9 @@
 // // O(1) TC m solve kro-bit manipulation 
 
 // // condition for zero and negative check kro
+
+// eturn (n&(n-1)==0)&&n>0; why bad oper error
+
 // class Solution {
 //     public boolean isPowerOfTwo(int n) {
 //         int num =n;
@@ -24,10 +27,18 @@
 // }
 
 
+// class Solution {
+//     public boolean isPowerOfTwo(int n) {
+//         if(n>0&&(n & (n-1))==0)return true ;
+//         else return false ;
+        
+//     }
+// }
+
+
 class Solution {
     public boolean isPowerOfTwo(int n) {
-        if(n>0&&(n & (n-1))==0)return true ;
-        else return false ;
+       return ((n&(n-1))==0)&&n>0;
         
     }
 }
