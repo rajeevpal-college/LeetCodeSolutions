@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0560-subarray-sum-equals-k](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0605-can-place-flowers](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0704-binary-search](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0704-binary-search/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -72,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0507-perfect-number](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0728-self-dividing-numbers/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1175-prime-arrangements](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1175-prime-arrangements/) | Easy |
 | [1185-day-of-the-week](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1185-day-of-the-week/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
@@ -100,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0349-intersection-of-two-arrays](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0414-third-maximum-number](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 ## Counting Sort
@@ -162,6 +165,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0605-can-place-flowers/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -212,6 +216,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0075-sort-colors/) | Medium |
+| [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -339,4 +344,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1175-prime-arrangements](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1175-prime-arrangements/) | Easy |
+## Polygons
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 <!---LeetCode Topics End-->
