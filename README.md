@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1175-prime-arrangements](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1175-prime-arrangements/) | Easy |
 | [1185-day-of-the-week](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1185-day-of-the-week/) | Easy |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1360-number-of-days-between-two-dates](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 ## String
