@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -79,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1360-number-of-days-between-two-dates](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -106,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -168,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0605-can-place-flowers](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0605-can-place-flowers/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1838-frequency-of-the-most-frequent-element/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
