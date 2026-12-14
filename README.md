@@ -238,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0547-number-of-provinces](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0547-number-of-provinces/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -297,6 +298,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0110-balanced-binary-tree](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0547-number-of-provinces](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0547-number-of-provinces/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,6 +315,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0100-same-tree](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0547-number-of-provinces/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -353,4 +356,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0976-largest-perimeter-triangle/) | Easy |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0547-number-of-provinces](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0547-number-of-provinces/) | Medium |
 <!---LeetCode Topics End-->
