@@ -127,7 +127,7 @@
  
 
 
-// without collections.sort(nameodAL) 
+// without collections.sort(nameodAL)  O(n) time complexity
 class Solution {
     public int kthSmallest(TreeNode root, int k) {
         //arraylist ko define kro create kr 
