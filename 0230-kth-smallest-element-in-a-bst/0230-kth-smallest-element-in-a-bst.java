@@ -95,39 +95,8 @@
 
 
 
-//Collection.sort(name of AL) se kth smallest element , brute force : O(NlogN) time complexity
+// //Collection.sort(name of AL) se kth smallest element , brute force : O(NlogN) time complexity
 
-class Solution {
-    public int kthSmallest(TreeNode root, int k) {
-        //arraylist ko define kro create kr 
-        // AL<type> name= new AL<>();   new AL<>() bakchodi smjh nhi aati kyu krte h 
-
-        ArrayList<Integer> nameAL=new ArrayList<>();
-        reTravStoFunN(root,nameAL);
-
-        Collections.sort(nameAL);
-         
-        // return nameAL[k-1]; 
-        return nameAL.get(k-1);
-
-        
-    }
-    // recursive traversal and stor function to store in arraylist 
-
-    public void reTravStoFunN(TreeNode root,ArrayList<Integer>nameAL){
-        if(root==null){return;}//close recursive func 
-        nameAL.add(root.val);
-
-        reTravStoFunN(root.left,nameAL);
-        reTravStoFunN(root.right,nameAL);
-    
-
-    }
-}
- 
-
-
-// // without collections.sort(nameodAL)  O(n) time complexity
 // class Solution {
 //     public int kthSmallest(TreeNode root, int k) {
 //         //arraylist ko define kro create kr 
@@ -136,7 +105,7 @@ class Solution {
 //         ArrayList<Integer> nameAL=new ArrayList<>();
 //         reTravStoFunN(root,nameAL);
 
-//         //Collections.sort(nameAL);
+//         Collections.sort(nameAL);
          
 //         // return nameAL[k-1]; 
 //         return nameAL.get(k-1);
@@ -147,13 +116,44 @@ class Solution {
 
 //     public void reTravStoFunN(TreeNode root,ArrayList<Integer>nameAL){
 //         if(root==null){return;}//close recursive func 
-        
+//         nameAL.add(root.val);
 
 //         reTravStoFunN(root.left,nameAL);
-//         nameAL.add(root.val);
 //         reTravStoFunN(root.right,nameAL);
     
 
 //     }
 // }
+ 
+
+
+// without collections.sort(nameodAL)  O(n) time complexity
+class Solution {
+    public int kthSmallest(TreeNode root, int k) {
+        //arraylist ko define kro create kr 
+        // AL<type> name= new AL<>();   new AL<>() bakchodi smjh nhi aati kyu krte h 
+
+        ArrayList<Integer> nameAL=new ArrayList<>();
+        reTravStoFunN(root,nameAL);
+
+        //Collections.sort(nameAL);
+         
+        // return nameAL[k-1]; 
+        return nameAL.get(k-1);
+
+        
+    }
+    // recursive traversal and stor function to store in arraylist 
+
+    public void reTravStoFunN(TreeNode root,ArrayList<Integer>nameAL){
+        if(root==null){return;}//close recursive func 
+        
+
+        reTravStoFunN(root.left,nameAL);
+        nameAL.add(root.val);
+        reTravStoFunN(root.right,nameAL);
+    
+
+    }
+}
 
