@@ -1,0 +1,43 @@
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+//  */
+// preorder array se tree banana h 
+// rooot left right is preorder 
+
+
+class Solution {
+    private int i=0;
+
+    public TreeNode bstFromPreorder(int[] preorder) {
+        return build(preorder,Integer.MAX_VALUE);
+        
+    }
+
+
+    private TreeNode build(int [] preorder, int upperBound){
+        if(i==preorder.length||preorder[i]>upperBound){
+            return null;
+        }
+
+
+        TreeNode root = new TreeNode(preorder[i++]);
+
+        // root.left=build(preorder,root.val);
+
+        root.left=build(preorder,root.val);
+        root.right=build(preorder,upperBound);
+        return root;
+    }
+}
