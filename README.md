@@ -93,6 +93,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0125-valid-palindrome](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0290-word-pattern](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0344-reverse-string/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1360-number-of-days-between-two-dates](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 ## Sorting
@@ -274,6 +275,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0145-binary-tree-postorder-traversal](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -350,6 +352,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/0020-valid-parentheses/) | Easy |
+| [1021-remove-outermost-parentheses](https://github.com/rajeevpal-college/LeetCodeSolutions/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
